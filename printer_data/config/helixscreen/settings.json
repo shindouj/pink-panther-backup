@@ -174,8 +174,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"ut139c-skadis-holder-with-t-clip_ASA_16m0s.gcode\",\"job_id\":\"0002B6\",\"object_height\":16.6,\"start_time\":1797469247.1003482}",
-        "outlines": "{\"filename\":\"ut139c-skadis-holder-with-t-clip_ASA_16m0s.gcode\",\"objects\":[[[109.8,113.6],[109.8,132.4],[137.9,132.4],[137.9,113.6]],[[119.2,156.6],[119.2,186.4],[190.4,186.4],[190.4,156.6]]]}"
+        "last_occupied": "{\"filename\":\"knipex_1252195_ASA_1h12m.gcode\",\"job_id\":\"0002B7\",\"object_height\":56.4,\"start_time\":1797504378.2813501}",
+        "outlines": "{\"filename\":\"knipex_1252195_ASA_1h12m.gcode\",\"objects\":[[[182.2,120.7],[182.2,172.1],[221.0,172.1],[221.0,120.7]],[[146.3,139.9],[146.3,157.3],[157.9,157.3],[157.9,139.9]],[[152.8,195.7],[152.8,235.5],[222.6,235.5],[222.6,195.7]],[[175.6,60.4],[175.6,101.1],[225.0,101.1],[225.0,60.4]],[[78.4,199.8],[78.4,240.5],[130.8,240.5],[130.8,199.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -349,20 +349,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 1.4947222222223617
+            "used_h": 1.9147222222224274
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 1.4947222222223617
+            "used_h": 1.9147222222224274
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 1.4947222222223617
+            "used_h": 1.9147222222224274
           }
         },
-        "total_h": 1.4947222222223617
+        "total_h": 1.9147222222224274
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
