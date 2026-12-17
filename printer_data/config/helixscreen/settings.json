@@ -64,16 +64,6 @@
     "entries": [
       {
         "phases": {
-          "BED_MESH": 46,
-          "PURGING": 14
-        },
-        "temp_bucket": 2,
-        "timestamp": 1791052823,
-        "total": 414,
-        "window": 1
-      },
-      {
-        "phases": {
           "BED_MESH": 47,
           "PURGING": 14
         },
@@ -164,14 +154,25 @@
         "timestamp": 1797468754,
         "total": 612,
         "window": 1
+      },
+      {
+        "heating": 185,
+        "phases": {
+          "PURGING": 8,
+          "QGL": 285
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797469851,
+        "total": 603,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Skadis KnipexSuperKnips_ASA_3m57s.gcode\",\"job_id\":\"0002B5\",\"object_height\":15.4,\"start_time\":1797468142.7251747}",
-        "outlines": "{\"filename\":\"Skadis KnipexSuperKnips_ASA_3m57s.gcode\",\"objects\":[[[141.5,137.1],[141.5,159.9],[158.5,159.9],[158.5,137.1]]]}"
+        "last_occupied": "{\"filename\":\"ut139c-skadis-holder-with-t-clip_ASA_16m0s.gcode\",\"job_id\":\"0002B6\",\"object_height\":16.6,\"start_time\":1797469247.1003482}",
+        "outlines": "{\"filename\":\"ut139c-skadis-holder-with-t-clip_ASA_16m0s.gcode\",\"objects\":[[[109.8,113.6],[109.8,132.4],[137.9,132.4],[137.9,113.6]],[[119.2,156.6],[119.2,186.4],[190.4,186.4],[190.4,156.6]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -345,20 +346,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.18694444444444225
+            "used_h": 0.49472222222220663
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.18694444444444225
+            "used_h": 0.49472222222220663
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.18694444444444225
+            "used_h": 0.49472222222220663
           }
         },
-        "total_h": 0.18694444444444225
+        "total_h": 0.49472222222220663
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -469,10 +470,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.3351701498031616
+        "heat_rate": 1.1256375312805176
       },
       "heater_bed": {
-        "heat_rate": 5.358761787414551
+        "heat_rate": 2.615283250808716
       }
     }
   },
