@@ -64,16 +64,6 @@
     "entries": [
       {
         "phases": {
-          "BED_MESH": 49,
-          "PURGING": 14
-        },
-        "temp_bucket": 2,
-        "timestamp": 1791057133,
-        "total": 476,
-        "window": 1
-      },
-      {
-        "phases": {
           "BED_MESH": 45,
           "PURGING": 14
         },
@@ -168,13 +158,24 @@
         "timestamp": 1797505026,
         "total": 648,
         "window": 1
+      },
+      {
+        "heating": 176,
+        "phases": {
+          "PURGING": 9,
+          "QGL": 260
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797512789,
+        "total": 579,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Side-Sleeper E-Reader Stand_ASA_2h22m.gcode\",\"job_id\":\"0002B8\",\"object_height\":75.4,\"start_time\":1797511679.9953113}",
+        "last_occupied": "{\"filename\":\"Side-Sleeper E-Reader Stand_ASA_2h22m.gcode\",\"job_id\":\"0002B9\",\"object_height\":75.4,\"start_time\":1797512210.383366}",
         "outlines": "{\"filename\":\"Side-Sleeper E-Reader Stand_ASA_2h22m.gcode\",\"objects\":[[[147.3,41.6],[147.3,81.1],[161.0,81.1],[161.0,41.6]],[[83.2,69.6],[83.2,82.6],[121.3,82.6],[121.3,69.6]],[[83.2,32.8],[83.2,45.8],[121.3,45.8],[121.3,32.8]],[[54.4,163.6],[54.4,276.2],[245.6,276.2],[245.6,163.6]],[[185.0,24.1],[185.0,70.5],[245.0,70.5],[245.0,24.1]],[[102.7,104.2],[102.7,144.9],[155.1,144.9],[155.1,104.2]],[[176.5,94.5],[176.5,139.9],[249.0,139.9],[249.0,94.5]]]}"
       },
       "default_macros": {
@@ -349,20 +350,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 1.9147222222224274
+            "used_h": 4.555277777778396
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 1.9147222222224274
+            "used_h": 4.555277777778396
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 1.9147222222224274
+            "used_h": 4.555277777778396
           }
         },
-        "total_h": 1.9147222222224274
+        "total_h": 4.555277777778396
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -473,10 +474,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.093971610069275
+        "heat_rate": 1.2574578523635864
       },
       "heater_bed": {
-        "heat_rate": 2.615283250808716
+        "heat_rate": 5.984338283538818
       }
     }
   },
