@@ -63,20 +63,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 172,
-        "phases": {
-          "BED_MESH": 8,
-          "HOMING": 15,
-          "PURGING": 7,
-          "QGL": 288
-        },
-        "skipped": [],
-        "temp_bucket": 2,
-        "timestamp": 1797468754,
-        "total": 612,
-        "window": 1
-      },
-      {
         "heating": 185,
         "phases": {
           "PURGING": 8,
@@ -182,14 +168,26 @@
         "timestamp": 1797599252,
         "total": 604,
         "window": 1
+      },
+      {
+        "heating": 74,
+        "phases": {
+          "BED_MESH": 2,
+          "PURGING": 11,
+          "QGL": 52
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797599956,
+        "total": 576,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"llaves_ASA_32m27s.gcode\",\"job_id\":\"0002BF\",\"object_height\":83.0,\"start_time\":1797598647.9426217}",
-        "outlines": "{\"filename\":\"llaves_ASA_42m45s.gcode\",\"objects\":[[[162.1,118.8],[162.1,181.2],[187.7,181.2],[187.7,118.8]],[[112.3,118.8],[112.3,181.2],[137.9,181.2],[137.9,118.8]]]}"
+        "last_occupied": "{\"filename\":\"llaves_ASA_32m27s.gcode\",\"job_id\":\"0002C0\",\"object_height\":83.0,\"start_time\":1797599380.4923835}",
+        "outlines": "{\"filename\":\"llaves_ASA_32m27s.gcode\",\"objects\":[[[162.1,118.8],[162.1,181.2],[187.7,181.2],[187.7,118.8]],[[112.3,118.8],[112.3,181.2],[137.9,181.2],[137.9,118.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -363,20 +361,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 16.26833333331106
+            "used_h": 16.893888888868712
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 16.26833333331106
+            "used_h": 16.893888888868712
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 16.26833333331106
+            "used_h": 16.893888888868712
           }
         },
-        "total_h": 16.26833333331106
+        "total_h": 16.893888888868712
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
@@ -487,7 +485,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.170028805732727
+        "heat_rate": 1.207698941230774
       },
       "heater_bed": {
         "heat_rate": 5.984338283538818
