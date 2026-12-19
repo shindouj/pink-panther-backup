@@ -187,7 +187,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"llaves_ASA_32m27s.gcode\",\"job_id\":\"0002C1\",\"object_height\":83.0,\"start_time\":1797602792.2394352}",
+        "last_occupied": "{\"filename\":\"llaves_ASA_4h22m.gcode\",\"job_id\":\"0002C2\",\"object_height\":70.0,\"start_time\":1797631216.2184932}",
         "outlines": "{\"filename\":\"llaves_ASA_32m27s.gcode\",\"objects\":[[[162.1,118.8],[162.1,181.2],[187.7,181.2],[187.7,118.8]],[[112.3,118.8],[112.3,181.2],[137.9,181.2],[137.9,118.8]]]}"
       },
       "default_macros": {
@@ -266,7 +266,7 @@
             "temperature_sensor Cartographer_MCU",
             "temperature_fan controller_fan_2"
           ],
-          "timestamp": "2026-12-18T18:10:41Z"
+          "timestamp": "2026-12-19T02:04:49Z"
         },
         "optional": []
       },
@@ -362,20 +362,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 19.21916666665429
+            "used_h": 21.350833333328104
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 19.21916666665429
+            "used_h": 21.350833333328104
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 19.21916666665429
+            "used_h": 21.350833333328104
           }
         },
-        "total_h": 19.21916666665429
+        "total_h": 21.350833333328104
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
