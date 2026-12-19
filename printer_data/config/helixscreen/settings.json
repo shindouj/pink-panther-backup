@@ -63,17 +63,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 176,
-        "phases": {
-          "PURGING": 9,
-          "QGL": 260
-        },
-        "temp_bucket": 2,
-        "timestamp": 1797512789,
-        "total": 579,
-        "window": 1
-      },
-      {
         "heating": 187,
         "phases": {
           "PURGING": 9,
@@ -181,13 +170,23 @@
         "timestamp": 1797632004,
         "total": 788,
         "window": 1
+      },
+      {
+        "heating": 109,
+        "phases": {
+          "PURGING": 20
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797646733,
+        "total": 155,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"llaves_ASA_4h22m.gcode\",\"job_id\":\"0002C2\",\"object_height\":70.0,\"start_time\":1797631216.2184932}",
+        "last_occupied": "{\"filename\":\"llaves_ASA_resume_layer321.gcode\",\"job_id\":\"0002C3\",\"object_height\":0.0,\"start_time\":1797646577.1854267}",
         "outlines": "{\"filename\":\"llaves_ASA_32m27s.gcode\",\"objects\":[[[162.1,118.8],[162.1,181.2],[187.7,181.2],[187.7,118.8]],[[112.3,118.8],[112.3,181.2],[137.9,181.2],[137.9,118.8]]]}"
       },
       "default_macros": {
@@ -266,7 +265,7 @@
             "temperature_sensor Cartographer_MCU",
             "temperature_fan controller_fan_2"
           ],
-          "timestamp": "2026-12-19T02:04:49Z"
+          "timestamp": "2026-12-19T02:41:29Z"
         },
         "optional": []
       },
@@ -486,7 +485,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.00173020362854
+        "heat_rate": 1.1648379564285278
       },
       "heater_bed": {
         "heat_rate": 3.3830792903900146
