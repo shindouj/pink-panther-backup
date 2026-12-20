@@ -186,8 +186,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"llaves_ASA_resume_layer321.gcode\",\"job_id\":\"0002C3\",\"object_height\":0.0,\"start_time\":1797646577.1854267}",
-        "outlines": "{\"filename\":\"llaves_ASA_32m27s.gcode\",\"objects\":[[[162.1,118.8],[162.1,181.2],[187.7,181.2],[187.7,118.8]],[[112.3,118.8],[112.3,181.2],[137.9,181.2],[137.9,118.8]]]}"
+        "last_occupied": "{\"filename\":\"llaves_ASA_resume_layer321.gcode\",\"job_id\":\"0002C4\",\"object_height\":0.0,\"start_time\":1797771580.5247042}",
+        "outlines": "{\"filename\":\"llaves_ASA_resume_layer321.gcode\",\"objects\":[[[149.2,124.8],[149.2,173.2],[197.6,173.2],[197.6,124.8]],[[1.8,74.4],[1.8,122.8],[99.0,122.8],[99.0,74.4]],[[1.6,124.8],[1.6,173.2],[147.6,173.2],[147.6,124.8]],[[103.8,175.2],[103.8,223.6],[298.6,223.6],[298.6,175.2]],[[55.2,225.6],[55.2,274.0],[298.8,274.0],[298.8,225.6]],[[2.0,175.1],[2.0,247.9],[50.4,247.9],[50.4,175.1]],[[100.8,25.8],[100.8,123.0],[149.2,123.0],[149.2,25.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
