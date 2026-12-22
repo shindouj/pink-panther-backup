@@ -190,7 +190,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"skadis_drill_bit_index_1-10mm_ASA_1h30m.gcode\",\"job_id\":\"0002D2\",\"object_height\":20.0,\"start_time\":1797961311.8700786}",
+        "last_occupied": "{\"filename\":\"skadis_drill_bit_index_1-10mm_ASA_1h30m.gcode\",\"job_id\":\"0002D3\",\"object_height\":20.0,\"start_time\":1797968723.6010506}",
         "outlines": "{\"filename\":\"skadis_drill_bit_index_1-10mm_ASA_1h30m.gcode\",\"objects\":[[[21.3,34.5],[21.3,265.5],[278.6,265.5],[278.6,34.5]]]}"
       },
       "default_macros": {
@@ -365,20 +365,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 47.52305555543956
+            "used_h": 47.53694444432841
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 47.52305555543956
+            "used_h": 47.53694444432841
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 47.52305555543956
+            "used_h": 47.53694444432841
           }
         },
-        "total_h": 47.52305555543956
+        "total_h": 47.53694444432841
       },
       "moonraker_api_key": false,
       "moonraker_host": "localhost",
