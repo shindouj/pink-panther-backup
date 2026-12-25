@@ -9,7 +9,7 @@
     "drm_device": "",
     "gcode_3d_rate": {
       "board": "unknown/4c/100bm/800x480/32bpp",
-      "rate": 76599.0625,
+      "rate": 36545.8203125,
       "version": "1.1.6 (0cae726)"
     },
     "gcode_render_mode": 0,
@@ -192,8 +192,8 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"skadis_bit_holder_24_slots_ASA_1h56m.gcode\",\"job_id\":\"0002DC\",\"object_height\":50.2,\"start_time\":1798149651.2476923}",
-        "outlines": "{\"filename\":\"skadis_bit_holder_24_slots_ASA_1h56m.gcode\",\"objects\":[[[66.0,186.3],[66.0,221.4],[234.0,221.4],[234.0,186.3]],[[153.4,132.4],[153.4,176.2],[233.6,176.2],[233.6,132.4]],[[153.4,78.6],[153.4,122.3],[233.6,122.3],[233.6,78.6]],[[95.9,134.8],[95.9,149.6],[115.5,149.6],[115.5,134.8]],[[123.7,146.9],[123.7,161.7],[143.3,161.7],[143.3,146.9]],[[124.4,121.7],[124.4,136.6],[144.0,136.6],[144.0,121.7]]]}"
+        "last_occupied": "{\"filename\":\"skadis_bit_holder_24_slots_ASA_1h29m.gcode\",\"job_id\":\"0002DD\",\"object_height\":63.0,\"start_time\":1798158477.1809661}",
+        "outlines": "{\"filename\":\"skadis_bit_holder_24_slots_ASA_1h29m.gcode\",\"objects\":[[[138.3,162.9],[138.3,206.7],[178.2,206.7],[178.2,162.9]],[[121.9,163.0],[121.9,169.7],[128.1,169.7],[128.1,163.0]],[[121.9,180.0],[121.9,186.7],[128.1,186.7],[128.1,180.0]],[[122.7,124.5],[122.7,152.7],[178.3,152.7],[178.3,124.5]],[[122.7,89.7],[122.7,118.0],[178.3,118.0],[178.3,89.7]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
